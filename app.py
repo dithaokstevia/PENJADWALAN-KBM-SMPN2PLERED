@@ -132,7 +132,6 @@ if toggle_mgmp:
       [
           "Gunakan Pengurus MGMP (Is_MGMP_P) + Bagi Sisa Mapel ke Pengurus",
           "Gunakan Status Penanggung Jawab (Is_MGMP)",
-          "Pilih Manual Guru MGMP",
           "Otomatis 1 Guru per Mapel MGMP",
       ],
       key="mgmp_mode_radio",
